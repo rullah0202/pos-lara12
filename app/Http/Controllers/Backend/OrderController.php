@@ -162,7 +162,7 @@ class OrderController extends Controller
                 ]);
 
         // ৪. ইনভয়েস নম্বর সহ পিডিএফ ডাউনলোড করা (এতে ফাইল ওভাররাইট হবে না)
-        return $pdf->download('invoice_' . $order->invoice_no . '.pdf');
+        return $pdf->stream('invoice-' . $order->invoice_no . '.pdf');
     } // End Method
 
 
